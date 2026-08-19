@@ -1,0 +1,14 @@
+# Compiled binaries
+Spotify
+*.o
+*.out
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs/Editor configs
+.vscode/
+.idea/
+.agents/
+.gemini/
